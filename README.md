@@ -1,1 +1,1 @@
-# -SQL-Basics-for-QA-Engineers-Beginner-Friendly-Guide-
+# SQL-Basics-for-QA-Engineers-Beginner-Friendly-Guide-
